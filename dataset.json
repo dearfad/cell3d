@@ -1,0 +1,182 @@
+[
+  {
+    "image": "images\\MCF7_2_6h_P0_CT_10x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 中央, 放大倍率: 10倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "CT",
+      "magnification": "10x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_CT_20x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 中央, 放大倍率: 20倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "CT",
+      "magnification": "20x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_CT_40x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 中央, 放大倍率: 40倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "CT",
+      "magnification": "40x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_LL_10x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 左下, 放大倍率: 10倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "LL",
+      "magnification": "10x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_LL_20x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 左下, 放大倍率: 20倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "LL",
+      "magnification": "20x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_LL_40x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 左下, 放大倍率: 40倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "LL",
+      "magnification": "40x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_LR_10x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 右下, 放大倍率: 10倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "LR",
+      "magnification": "10x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_LR_20x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 右下, 放大倍率: 20倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "LR",
+      "magnification": "20x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_LR_40x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 右下, 放大倍率: 40倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "LR",
+      "magnification": "40x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_UL_10x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 左上, 放大倍率: 10倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "UL",
+      "magnification": "10x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_UL_20x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 左上, 放大倍率: 20倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "UL",
+      "magnification": "20x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_UL_40x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 左上, 放大倍率: 40倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "UL",
+      "magnification": "40x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_UR_10x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 右上, 放大倍率: 10倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "UR",
+      "magnification": "10x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_UR_20x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 右上, 放大倍率: 20倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "UR",
+      "magnification": "20x"
+    }
+  },
+  {
+    "image": "images\\MCF7_2_6h_P0_UR_40x.tif",
+    "target": "细胞系: MCF7, 编号: 2, 时间: 6h, 代次: P0, 位置: 右上, 放大倍率: 40倍",
+    "features": {
+      "cell_line": "MCF7",
+      "id": "2",
+      "time": "6h",
+      "passage": "P0",
+      "position": "UR",
+      "magnification": "40x"
+    }
+  }
+]
